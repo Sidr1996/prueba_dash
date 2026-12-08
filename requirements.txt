@@ -24,12 +24,12 @@ joblib==1.2.0
 kiwisolver==1.4.4
 MarkupSafe==2.1.1
 matplotlib
-numpy
+numpy==1.23.5
+plotly==5.13.0
 oauthlib==3.2.2
 packaging==23.0
 pandas
 Pillow==9.4.0
-plotly==5.11.0
 prince==0.7.1
 pyasn1==0.4.8
 pyasn1-modules==0.2.8
